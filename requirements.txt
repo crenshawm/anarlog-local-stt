@@ -1,0 +1,11 @@
+fastapi==0.165.0
+faster-whisper==1.2.1
+huggingface-hub==2.5.0
+numpy==2.5.5
+openvino-genai==2026.4.1.0
+uvicorn==0.55.0
+websockets==17.4
+sherpa-onnx==2.0.3
+# openvino-telemetry is pulled in by openvino and removed after install (see README)
+# newer av releases break faster-whisper 1.2.1 file decoding
+av==16.1.0

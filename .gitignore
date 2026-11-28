@@ -1,0 +1,14 @@
+# Python environment and the private copy of uv
+.venv/
+tools/
+__pycache__/
+.pytest_cache/
+
+# Downloaded by scripts/download_models.py
+models/
+
+# Downloaded by scripts/download_test_clips.py
+tests/clips/
+
+# Runtime
+logs/
